@@ -21,12 +21,12 @@ Movies:
  - Top Gun (4K UHD) - April 2026
  - Top Gun Maverick (4K UHD) - April 2026
  - Rounders - April 2026
- - Johnny English Trology - April or May 2026
- - Austim Powers Trology - April or May 2026
- - The Kingsman Trology - TBD
+ - Johnny English Trilogy - April or May 2026
+ - Austin Powers Trilogy - April or May 2026
+ - The Kingsman Trilogy - TBD
  - How to Train Your Dragon (2025) - TBD
  - Bad Boys: Ride or Die - TBD
- - The Dark Knight Trology (4K UHD) - April or May 2026
+ - The Dark Knight Trilogy (4K UHD) - April or May 2026
  - Total Recall - April or May 2026
  - Elf (4K UHD) - Late 2026
  - Kindergarden Cop (4K UHD) - April or May 2026

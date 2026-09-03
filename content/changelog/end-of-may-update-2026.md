@@ -20,7 +20,7 @@ Movies:
  - Top Gun (4K UHD) - Summer 2026
  - Top Gun Maverick (4K UHD) - Summer 2026
  - Rounders - Summer 2026
- - The Kingsman Trology - TBD
+ - The Kingsman Trilogy - TBD
  - Bad Boys: Ride or Die - TBD
  - Elf (4K UHD) - Late 2026
  - Jingle All The Way - Late 2026

@@ -61,9 +61,9 @@ Movies:
  - Top Gun (4K UHD Upgrade)
  - Top Gun Maverick (4K UHD Upgrade)
  - The Kingsman Trilogy:
-  - Kingsman: The Secret Service
-  - Kingsman: The Golden Circle
-  - The King's Man
+   - Kingsman: The Secret Service
+   - Kingsman: The Golden Circle
+   - The King's Man
  - Bad Boys: Ride or Die
  - Elf (4K UHD)
  - Jingle All The Way

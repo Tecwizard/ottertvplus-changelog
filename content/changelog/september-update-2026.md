@@ -4,6 +4,7 @@ date: 2026-09-03T12:00:00.000-04:00
 excerpt: New movies and some quality of life updates for certain movies...
 tags:
   - Update
+  - New Movies
 image:
 ---
 
